@@ -1,0 +1,15 @@
+
+[functions.get-daily-picks]
+enabled = true
+verify_jwt = false
+import_map = "./functions/get-daily-picks/deno.json"
+
+
+
+
+
+
+
+
+
+
